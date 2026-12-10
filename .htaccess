@@ -9,3 +9,6 @@ ExpiresByType image/jpeg "access plus 1 year"
 ExpiresByType image/svg+xml "access plus 1 year"
 ExpiresByType text/css "access plus 1 month"
 </IfModule>
+
+# Block access to Git internals
+RedirectMatch 404 /\.git
