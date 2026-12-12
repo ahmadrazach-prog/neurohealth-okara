@@ -1,9 +1,11 @@
-/* Neuro clinic, Okara — brand: cerebral blue + ink + mint. One family (Manrope) + Nastaliq for Urdu. */
+/* Neuro clinic, Okara — brand: cerebral blue + ink + mint. Poppins headings, Montserrat UI, Roboto body, Helvetica fallback, Nastaliq for Urdu. */
 :root{
   --ink:#10224E;--ink-2:#41507a;--muted:#6a7594;
   --blue:#2446D8;--blue-d:#1a35a8;--mist:#EEF2FB;--line:#dde3f2;
   --mint:#14B184;--mint-d:#0f9670;--red:#D93B30;--white:#fff;
-  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"Roboto","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --head:"Poppins","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ui:"Montserrat","Helvetica Neue",Helvetica,Arial,sans-serif;
   --urdu:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;
 }
 *{box-sizing:border-box;min-width:0}
@@ -14,7 +16,8 @@ a{color:var(--blue)}
 :focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:99}
-h1,h2,h3{line-height:1.1;margin:0 0 .5em;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.15;margin:0 0 .5em;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.btn,nav.main a,.brand b,.brand small,.creds b,.cat,.go,.link,summary,.live,.tag b,.crumbs,.meta,.areas span,.row .go,.tl::before,.alert .fast div,.toc b,.post .cat,.ahead .cat{font-family:var(--ui)}
 h1{font-size:clamp(2.3rem,5vw,3.9rem)}
 h2{font-size:clamp(1.75rem,3vw,2.6rem)}
 h3{font-size:1.2rem;letter-spacing:-.01em}
@@ -35,8 +38,8 @@ p{margin:0 0 1em}
 header.site{background:#fff;position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:1.2rem}
 .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink)}
-.brand .mark{width:46px;height:46px;flex:none}
-.brand b{display:block;font-size:1.08rem;line-height:1.15;letter-spacing:-.01em}
+.brand .mark{width:52px;height:52px;flex:none;object-fit:contain}
+.brand b{display:block;font-size:1.02rem;line-height:1.2;font-weight:700}
 .brand small{color:var(--muted);font-size:.8rem;white-space:nowrap}
 nav.main ul{list-style:none;display:flex;gap:1.6rem;margin:0;padding:0}
 nav.main a{white-space:nowrap;text-decoration:none;color:var(--ink-2);font-weight:600;font-size:.96rem;padding:.4rem 0;border-bottom:2px solid transparent}
