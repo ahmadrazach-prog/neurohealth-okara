@@ -262,3 +262,23 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.6rem;
 .dots button{width:10px;height:10px;border-radius:999px;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0;transition:width .3s}
 .dots button[aria-selected=true]{width:28px;background:#fff}
 @media(max-width:900px){.hctl{position:relative;left:auto;bottom:auto;justify-content:center;padding:14px 0 18px;background:var(--blue-d)}}
+/* contact list with icons */
+.reach{list-style:none;padding:0;margin:1rem 0 1.8rem}
+.reach li{display:grid;grid-template-columns:22px 1fr;gap:.9rem;padding:.95rem 0;border-bottom:1px solid var(--line);align-items:start}
+.reach li svg{width:20px;height:20px;color:var(--mint);margin-top:.15rem;fill:none}
+.reach li svg[fill="currentColor"]{fill:var(--mint)}
+.reach b{display:block;font-family:var(--ui);font-weight:700;color:var(--ink);font-size:.98rem}
+.reach span{color:var(--ink-2)}
+.reach a{font-weight:600}
+.reach.dark{margin:0}
+.reach.dark li{border-color:rgba(255,255,255,.12);padding:.75rem 0;font-size:.92rem}
+.reach.dark b{color:#fff;font-size:.92rem}
+.reach.dark span{color:#b9c4e6}
+.reach.dark a{color:#fff}
+.fbrand .fl{display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem}
+.fbrand .fl b{color:#fff;font-family:var(--head);font-size:1.15rem}
+.flogo{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.flogo img{width:42px;height:42px;object-fit:contain}
+.frole{color:var(--mint);font-weight:600;font-family:var(--ui);font-size:.9rem}
+footer.site h4{font-family:var(--ui);font-size:.95rem}
+footer.site .cols{grid-template-columns:1.25fr 1fr 1fr 1.35fr}
